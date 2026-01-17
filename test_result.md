@@ -150,11 +150,14 @@ backend:
     file: "backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: true
         agent: "main"
         comment: "Ride estimate and creation endpoints implemented with fare calculation"
+      - working: true
+        agent: "testing"
+        comment: "✅ Ride APIs tested successfully: POST /api/rides/estimate (fare estimation), POST /api/rides (create ride), GET /api/rides/history/client (client history). Fare calculation working correctly (1432 XAF for 2.41km ride), ride creation and history retrieval functioning properly."
 
   - task: "Ride Status Updates"
     implemented: true
